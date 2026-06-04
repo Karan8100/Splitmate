@@ -1,0 +1,17 @@
+config.properties
+repomix-output.xml
+
+# Compiled class files
+*.class
+
+# Log files
+*.log
+
+# Ignore configuration files that contain passwords!
+config.properties
+.env
+
+# VS Code / IDE specific folders
+.vscode/
+.idea/
+*.iml
