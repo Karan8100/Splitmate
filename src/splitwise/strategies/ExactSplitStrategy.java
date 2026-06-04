@@ -4,7 +4,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 import src.splitwise.entities.Split;
-import src.splitwise.strategies.*;
+
 
 public class ExactSplitStrategy implements SplitStrategy {
     @Override
